@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Longevity Coffee® | Whole Bean Coffee, 12 oz and 5 lb Bags</title>
+  <meta name="description" content="Smooth, low-acid whole bean coffee from Longevity Coffee® in Thousand Oaks, CA. 12 oz and 5 lb bags, shipped in the US. $100 minimum order.">
+  <meta property="og:title" content="Longevity Coffee®">
+  <meta property="og:description" content="Smooth, low-acid whole bean coffee in 12 oz and 5 lb bags.">
+  <meta property="og:image" content="https://longevitycoffee.com/img/share.jpg">
+  <meta property="og:url" content="https://longevitycoffee.com/">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://longevitycoffee.com/">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/site.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"Longevity Coffee",
+   "address":{"@type":"PostalAddress","streetAddress":"2849 E Thousand Oaks Blvd","addressLocality":"Thousand Oaks","addressRegion":"CA","postalCode":"91362","addressCountry":"US"},
+   "telephone":"+1-805-836-2849","url":"https://longevitycoffee.com"}
+  </script>
+</head>
+<body id="top">
+<div class="notice"><span>Whole bean only. <span data-min>$100</span> minimum order.</span></div>
+<header class="site-header">
+  <nav aria-label="Main"><a href="#shop">Shop</a><a class="wide" href="#brew">Brew guide</a><a href="#cafe">Café</a></nav>
+  <a class="brand" href="#top" aria-label="Longevity Coffee home"><img src="img/logo-mark.png" alt="" width="196" height="436"></a>
+  <button class="cart-btn" type="button" onclick="openCart()">Cart <b data-cart-count hidden>0</b></button>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="hero-copy">
+      <h1>Smooth, low&#8209;acid coffee. Whole&nbsp;bean.</h1>
+      <p>The coffee we pour at our café in Thousand Oaks, shipped to your door in 12&nbsp;oz and 5&nbsp;lb bags.</p>
+      <a class="btn" href="#shop">Shop coffee</a>
+    </div>
+    <div class="bags">
+      <img class="big" src="img/bag-5lb.webp" width="760" height="1149" alt="Longevity Coffee 5 lb bag, whole bean">
+      <img class="small" src="img/bag-12oz.webp" width="716" height="1200" alt="Longevity Coffee 12 oz bag, whole bean">
+    </div>
+  </div>
+
+  <section id="shop">
+    <div class="shop-head">
+      <h2>Pick your size</h2>
+      <p>Orders start at <span data-min>$100</span>. Mix the two sizes any way you like.</p>
+    </div>
+    <div class="shop-grid" id="shop-grid"></div>
+  </section>
+
+  <section class="split" id="coffee">
+    <img src="img/latte-hand.jpg" width="1500" height="1583" alt="A latte with a heart poured on top, in a Longevity Coffee cup" loading="lazy">
+    <div>
+      <h2>We built our own roaster</h2>
+      <p>It took more than five years to design and build. Every bag is roasted on it.</p>
+      <p>The beans are Arabica from small family farms at high altitude, picked and sorted by hand.</p>
+    </div>
+  </section>
+
+  <section id="brew" class="brew">
+    <div>
+      <h2>How we make a pour over</h2>
+      <p>Grind the beans just before you brew. Pour about twice as much water as coffee, stir gently and wait 30 to 45 seconds. Then pour the rest in slow, steady spirals.</p>
+    </div>
+    <table>
+      <thead><tr><th scope="col">Cup</th><th scope="col">Coffee</th><th scope="col">Tablespoons</th></tr></thead>
+      <tbody>
+        <tr><td>12 oz</td><td>21 g</td><td>3.5</td></tr>
+        <tr><td>16 oz</td><td>29 g</td><td>5</td></tr>
+        <tr><td>20 oz</td><td>36 g</td><td>7</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="cafe" class="cafe">
+    <div class="cafe-photos">
+      <img src="img/pour.jpg" width="1000" height="666" alt="Milk being poured into a latte" loading="lazy">
+      <img src="img/iced-latte.jpg" width="1000" height="666" alt="Iced latte on the café counter" loading="lazy">
+      <img src="img/iced-hand.jpg" width="1000" height="666" alt="A barista holding an iced coffee" loading="lazy">
+    </div>
+    <div class="cafe-row">
+      <div><h2>Or come see us</h2><p>Manual espresso, cold brew, toasts, smoothie bowls and drinks made with tonic herbs.</p></div>
+      <div><strong>2849 E Thousand Oaks Blvd</strong>Thousand Oaks, CA 91362<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Longevity+Coffee+2849+E+Thousand+Oaks+Blvd+Thousand+Oaks+CA+91362" target="_blank" rel="noopener">Get directions</a></div>
+      <div><strong>7:30 am to 4:00 pm</strong><a href="tel:+18058362849">(805) 836-2849</a><br><a href="https://www.doordash.com/store/longevity-coffee-thousand-oaks-631096/" target="_blank" rel="noopener">Order on DoorDash</a></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="top"><span class="word">LONGEVITY</span><a class="btn" href="#shop">Shop coffee</a></div>
+  <div class="legal"><span>© 2026 Longevity Coffee, Inc.</span><span><a href="policies.html#shipping">Shipping and returns</a><a href="policies.html#privacy">Privacy</a></span></div>
+</footer>
+
+<div class="scrim" onclick="closeCart()"></div>
+<aside class="cart" id="cart" role="dialog" aria-label="Shopping cart">
+  <div class="cart-head"><h2>Your cart</h2><button type="button" onclick="closeCart()" aria-label="Close cart">×</button></div>
+  <div class="min"><span id="min-text"></span><i><b id="min-bar"></b></i></div>
+  <div id="cart-lines"></div>
+  <div class="cart-foot">
+    <dl>
+      <dt>Subtotal</dt><dd id="cart-sub">$0.00</dd>
+      <dt>Shipping</dt><dd id="cart-ship">–</dd>
+      <dt class="grand">Total</dt><dd class="grand" id="cart-total">$0.00</dd>
+    </dl>
+    <button class="btn" id="checkout-btn" type="button" onclick="checkout()">Check out with PayPal</button>
+    <p class="secure">Pay with PayPal or a debit or credit card.</p>
+  </div>
+</aside>
+<script src="js/store.js"></script>
+</body>
+</html>
