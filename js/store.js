@@ -13,14 +13,14 @@ const STORE = {
   // price: null = not set yet (shows "Price coming soon")
   products: [
     {
-      id: "lc-12oz-wb", name: "12 oz Bag", paypalName: "Longevity Coffee 12 oz Bag (Whole Bean)",
+      id: "lc-12oz-wb", name: "12 oz Bag", paypalName: "Longevity Coffee 12 oz Bag (Organic Whole Bean)",
       price: null, img: "img/bag-12oz.webp", w: 716, h: 1200, artHeight: "66%",
-      blurb: "Whole bean. Makes about 16 twelve-ounce cups.",
+      blurb: "Organic whole bean. Makes about 16 twelve-ounce cups.",
     },
     {
-      id: "lc-5lb-wb", name: "5 lb Bag", paypalName: "Longevity Coffee 5 lb Bag (Whole Bean)",
+      id: "lc-5lb-wb", name: "5 lb Bag", paypalName: "Longevity Coffee 5 lb Bag (Organic Whole Bean)",
       price: null, img: "img/bag-5lb.webp", w: 760, h: 1149, artHeight: "88%",
-      blurb: "Whole bean. Makes about 108 twelve-ounce cups. The one for offices, cafés and big households.",
+      blurb: "Organic whole bean. Makes about 108 twelve-ounce cups. The one for offices, cafés and big households.",
     },
   ],
 };
@@ -88,7 +88,7 @@ function stepper(qty, label, onChange) {
 }
 function bagImg(p) {
   const i = el("img"); i.src = p.img; i.width = p.w; i.height = p.h;
-  i.alt = "Longevity Coffee " + p.name + ", whole bean";
+  i.alt = "Longevity Coffee " + p.name + ", organic whole bean";
   return i;
 }
 
@@ -102,7 +102,7 @@ function renderCart() {
   c.forEach((l) => {
     const p = productById(l.id), row = el("div", "cart-line"), pic = el("div", "pic");
     pic.append(bagImg(p));
-    row.append(pic, el("strong", null, p.name + ", whole bean"), el("span", null, money(p.price * l.qty)),
+    row.append(pic, el("strong", null, p.name + ", organic whole bean"), el("span", null, money(p.price * l.qty)),
       stepper(l.qty, p.name, (d) => setQty(l.id, l.qty + d)));
     list.append(row);
   });
