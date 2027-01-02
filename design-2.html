@@ -133,7 +133,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const ul = document.createElement("ul"); ul.className = "ticks";
     ["Organic Arabica, low-acid", "Whole bean, ready to grind", cups[i]].forEach((t) => {
       const li = document.createElement("li");
-      li.innerHTML = '<svg viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="11" fill="#173b31"/><path d="m6.500 11.300 3 3 6-6.300" fill="none" stroke="#fcf7ec" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+      li.innerHTML = '<svg viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="11" fill="#4c7660"/><path d="m6.500 11.300 3 3 6-6.300" fill="none" stroke="#fcf7ec" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
       li.append(t); ul.append(li);
     });
     p.replaceWith(ul);
